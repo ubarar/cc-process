@@ -1,6 +1,2 @@
-*csv
-*xls
-.DS_store
-pyvenv.cfg
-lib/
-bin/
+# Created by venv; see https://docs.python.org/3/library/venv.html
+*
